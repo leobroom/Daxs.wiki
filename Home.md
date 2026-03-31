@@ -1,3 +1,30 @@
 Welcome to the Daxs wiki!
 
-Nothing to find here yet!
+**-This Wiki is work in progress-**
+
+## How to Get Started
+
+### Step 1: Install Daxs
+
+* Open Rhino 
+* launch the Package Manager via "_Packagemanager" command inside the Rhino commandline.
+* Search for "Daxs", install the plugin
+* Restart Rhino once the installation is complete.
+
+**Alternative:**
+* Download it via [food4rhino](https://www.food4rhino.com/en/app/daxs)
+
+### Step 2: Connect your gamepad
+
+* First, make sure your gamepad is already connected to your PC. You can check this in your **_Bluetooth & devices_** settings in Windows if you are using a wireless controller.
+
+### Step 3: Start navigating
+
+* After starting Rhino, turn on your gamepad.
+* That should be enough to get control of the currently selected viewport.
+
+In some cases, especially right after Rhino starts, you may need to click once into the viewport with your mouse before controller navigation becomes active.
+
+After that, it should work normally.
+
+And that is it.
