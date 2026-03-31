@@ -28,3 +28,11 @@ In some cases, especially right after Rhino starts, you may need to click once i
 After that, it should work normally.
 
 And that is it.
+
+## Performance
+
+Please note that Rhino, while moving the viewport, reduces the render quality in render mode. Daxs **can not do that (right now). So your GPU need to work more.
+
+Minimum requirements to run Daxs smoothly in render mode should be around a GeForce 2060 - depending of course the complexity of the model, the choice of render materials and your screen/viewport resolution.
+
+Please try to minimize the size of the navigation mesh as much as possible. As a rule of thumb it should have under 10000 vertices. Think about that the plugin does multiple times each second a mesh-ray intersection.
