@@ -6,12 +6,23 @@ The format is based on [Keep a Changelog](http://keepachangelog.com/)
 ## [0.2.4] (unreleased)
 
 ### Added
-- Added Controller Overlay (activated through Developer mode in settings
+- [Added Controller Overlay (activated through Developer mode in settings](https://github.com/leobroom/Daxs/issues/38)
+- [Save as Named View Action](https://github.com/leobroom/Daxs/issues/33)
    
 ### Changed
  
 ### Fixed
+- [Daxs Settings Laggy](https://github.com/leobroom/Daxs/issues/39)
+- [Daxs Settings - Large text labels are clipped](https://github.com/leobroom/Daxs/issues/38)
 
 ## [0.2.3] 25.03.2026
+### Added
+- Daxs Settings - Added graphics for some other gamepads [1](https://github.com/leobroom/Daxs/issues/31)[2](https://github.com/leobroom/Daxs/issues/30)
+### Changed
+### Fixed
 ## [0.2.2] 11.03.2026
-## [0.2.1] 10.04.2026
+## [0.2.1] 10.03.2026
+### Added
+### Changed
+### Fixed
+- [Fixed Wallkmode](https://github.com/leobroom/Daxs/issues/27)
