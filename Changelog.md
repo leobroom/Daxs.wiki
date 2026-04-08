@@ -10,6 +10,7 @@ The format is based on [Keep a Changelog](http://keepachangelog.com/)
 - [Save as Named View Action](https://github.com/leobroom/Daxs/issues/33)
    
 ### Changed
+- [Changed default offline graphic for a gamepad](https://github.com/leobroom/Daxs/issues/36)
  
 ### Fixed
 - [Daxs Settings Laggy](https://github.com/leobroom/Daxs/issues/39)
