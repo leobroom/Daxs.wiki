@@ -25,10 +25,22 @@ The format is based on [Keep a Changelog](http://keepachangelog.com/)
 - [Added Staircase to Sample Scene](https://github.com/leobroom/Daxs/issues/26)
 - [Add Display Message: Gamepad found with Logo](https://github.com/leobroom/Daxs/issues/21)
 - [Tested different Controllers, like the Steam controller](https://github.com/leobroom/Daxs/issues/22)
+-[Added gamepad keyboard simulation for eto](https://github.com/leobroom/Daxs/issues/15)
+- [Design - Icons for CommandsDaxs Logo](https://github.com/leobroom/Daxs/issues/14) [2](https://github.com/leobroom/Daxs/issues/13)
+- [Design Daxs - Settings](https://github.com/leobroom/Daxs/issues/12)
+- [Added new Gamepad Action System](https://github.com/leobroom/Daxs/issues/20)
+- [Added Demo Scene](https://github.com/leobroom/Daxs/issues/10)
+- [Add command support](https://github.com/leobroom/Daxs/issues/7)
+- [Added Navigation Mesh to Walkmode](https://github.com/leobroom/Daxs/issues/4)
+- [Added Walk Mode](https://github.com/leobroom/Daxs/issues/3)
+- [Button Binding](https://github.com/leobroom/Daxs/issues/2)
+- [Added persistant save oPtion in XML File and in 3dm Archive](https://github.com/leobroom/Daxs/issues/1)
+
 ### Changed
+- [Changed Project Structure](https://github.com/leobroom/Daxs/issues/9)
 - [Redone Gamepad recognition](https://github.com/leobroom/Daxs/issues/23)
 - [Text is now dependend on screen resolution](https://github.com/leobroom/Daxs/issues/18)
-- [Added new Gamepad Action System](https://github.com/leobroom/Daxs/issues/20)
+
 ### Fixed
 - [Fixed Wallkmode](https://github.com/leobroom/Daxs/issues/27)
 - [Fixed alot of performance issues](https://github.com/leobroom/Daxs/issues/16)
