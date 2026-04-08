@@ -18,11 +18,17 @@ The format is based on [Keep a Changelog](http://keepachangelog.com/)
 ## [0.2.3] 25.03.2026
 ### Added
 - Daxs Settings - Added graphics for some other gamepads [1](https://github.com/leobroom/Daxs/issues/31)[2](https://github.com/leobroom/Daxs/issues/30)
-### Changed
-### Fixed
 ## [0.2.2] 11.03.2026
+- missed tracking - sorry!
 ## [0.2.1] 10.03.2026
 ### Added
+- [Added Staircase to Sample Scene](https://github.com/leobroom/Daxs/issues/26)
+- [Add Display Message: Gamepad found with Logo](https://github.com/leobroom/Daxs/issues/21)
+- [Tested different Controllers, like the Steam controller](https://github.com/leobroom/Daxs/issues/22)
 ### Changed
+- [Redone Gamepad recognition](https://github.com/leobroom/Daxs/issues/23)
+- [Text is now dependend on screen resolution](https://github.com/leobroom/Daxs/issues/18)
+- [Added new Gamepad Action System](https://github.com/leobroom/Daxs/issues/20)
 ### Fixed
 - [Fixed Wallkmode](https://github.com/leobroom/Daxs/issues/27)
+- [Fixed alot of performance issues](https://github.com/leobroom/Daxs/issues/16)
