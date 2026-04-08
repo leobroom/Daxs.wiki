@@ -29,6 +29,10 @@ After that, it should work normally.
 
 And that is it.
 
+
+## Change Log
+[Go to Change Log](https://github.com/leobroom/Daxs/wiki/Changelog)
+
 ## Performance
 
 Please note that Rhino, while moving the viewport, reduces the render quality in render mode. Daxs **can not do that (right now). So your GPU need to work more.
