@@ -33,12 +33,12 @@ And that is it.
 You can switch between different Gamepad Movement Modes in Daxs.
 
 ### Fly Mode
-<img src="https://raw.githubusercontent.com/leobroom/Daxs/main/Resources/Wiki/Daxs_FlyMode.gif" alt="Daxs Fly Mode" width="450">
+<img src="https://raw.githubusercontent.com/leobroom/Daxs/main/Resources/Wiki/Daxs_FlyMode2.gif" alt="Daxs Fly Mode" width="450">
 
 Fly through your model
 
 ### Walk Mode
-<img src="https://raw.githubusercontent.com/leobroom/Daxs/main/Resources/Wiki/Daxs_WalkMode.gif" alt="Daxs Fly Mode" width="450">
+<img src="https://raw.githubusercontent.com/leobroom/Daxs/main/Resources/Wiki/Daxs_WalkMode2.gif" alt="Daxs Flywalk Mode" width="450">
 
 walk through your model, or a plane - depending if a navigation mesh is selected. (first-person view)
 
