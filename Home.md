@@ -33,6 +33,7 @@ And that is it.
 You can switch between different Gamepad Movement Modes in Daxs.
 
 ### Fly Mode
+![Daxs Fly Mode IMG](https://github.com/leobroom/Daxs/Resouces/Wiki/Daxs_FlyMode.gif)
 Comming soon...
 
 ### Walk Mode
