@@ -29,6 +29,14 @@ After that, it should work normally.
 
 And that is it.
 
+## Modes
+You can switch between different Gamepad Movement Modes in Daxs.
+
+### Fly Mode
+Comming soon...
+
+### Walk Mode
+Comming soon...
 
 ## Change Log
 [Go to Change Log](https://github.com/leobroom/Daxs/wiki/Changelog)
