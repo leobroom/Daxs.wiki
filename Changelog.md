@@ -3,14 +3,15 @@ All notable changes to this project will be documented in this file.
  
 The format is based on [Keep a Changelog](http://keepachangelog.com/)
  
-## [0.2.4] (unreleased)
+## [0.2.4] 12.04.2026
 
 ### Added
-- [Added Controller Overlay (activated through Developer mode in settings](https://github.com/leobroom/Daxs/issues/38)
+- [Controller Overlay (activated through developer mode in daxs settings](https://github.com/leobroom/Daxs/issues/38)
 - [Save as Named View Action](https://github.com/leobroom/Daxs/issues/33)
+- Some developer comfort functions (Creating easier videos/gifs for the future
    
 ### Changed
-- [Changed default offline graphic for a gamepad](https://github.com/leobroom/Daxs/issues/36)
+- [Changed default offline gamepad graphic in the daxs settings. Still a placeholder](https://github.com/leobroom/Daxs/issues/36)
  
 ### Fixed
 - [Daxs Settings Laggy](https://github.com/leobroom/Daxs/issues/39)
