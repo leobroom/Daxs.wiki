@@ -1,7 +1,3 @@
-Welcome to the Daxs wiki!
-
-**-This Wiki is work in progress-**
-
 ## How to Get Started
 
 ### Step 1: Install Daxs
@@ -28,6 +24,8 @@ In some cases, especially right after Rhino starts, you may need to click once i
 After that, it should work normally.
 
 And that is it.
+
+# Documentation
 
 ## Toolbar
 <img src="https://raw.githubusercontent.com/leobroom/Daxs/main/Resources/Wiki/Daxs_Toolbar.png" alt="Daxs Toolbar" width="200">
