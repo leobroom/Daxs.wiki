@@ -29,6 +29,14 @@ After that, it should work normally.
 
 And that is it.
 
+## Toolbar [0.2.4]
+<img src="https://raw.githubusercontent.com/leobroom/Daxs/main/Resources/Wiki/Daxs_Toolbar.png" alt="Daxs Toolbar" width="200">
+
+ ### <img src="https://raw.githubusercontent.com/leobroom/Daxs/main/Resources/StartStop.png" alt="Daxs Toolbar" width="24"> Start/Stop Daxs Runtime
+
+Starts or stops the Daxs Runtime. The default is, that Daxs is running automatically after a Rhino Instance started.<br/>
+You can turn this off inside the Daxs Settings -> Settings -> General -> [ ] Autostart
+
 ## Modes
 You can switch between different Gamepad Movement Modes in Daxs.
 
