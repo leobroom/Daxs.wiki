@@ -39,7 +39,7 @@ You can turn this off inside the Daxs Settings -> Settings -> General -> [ ] Aut
 
 ### <img src="https://raw.githubusercontent.com/leobroom/Daxs/main/Resources/Settings.png" alt="Daxs Settings" width="24"> Daxs Settings
 <img src="https://raw.githubusercontent.com/leobroom/Daxs/main/Resources/Wiki/Daxs_Settings.png" alt="Daxs Toolbar" width="200"><br/>
-Comming soon...
+Global Settings for the Daxs Plugin. More comming soon...
 
 ---
 ### <img src="https://raw.githubusercontent.com/leobroom/Daxs/main/Resources/fly.png" alt="Daxs Fly Mode" width="24"> Daxs Fly Mode
