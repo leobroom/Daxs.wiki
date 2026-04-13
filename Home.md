@@ -38,6 +38,7 @@ Starts or stops the Daxs Runtime. The default is, that Daxs is running automatic
 You can turn this off inside the Daxs Settings -> Settings -> General -> [ ] Autostart
 
 ### <img src="https://raw.githubusercontent.com/leobroom/Daxs/main/Resources/Settings.png" alt="Daxs Settings" width="24"> Daxs Settings
+<img src="https://raw.githubusercontent.com/leobroom/Daxs/main/Resources/Wiki/Daxs_Settings.png" alt="Daxs Toolbar" width="200"><br/>
 Comming soon...
 
 ---
@@ -49,6 +50,7 @@ Fly through your model
 <img src="https://raw.githubusercontent.com/leobroom/Daxs/main/Resources/Wiki/Daxs_WalkMode2.gif" alt="Daxs Flywalk Mode" width="450">
 
 Walk through your model, or a plane - depending if a navigation mesh is selected. (first-person view)
+
 ### <img src="https://raw.githubusercontent.com/leobroom/Daxs/main/Resources/SetCollision.png" alt="Daxs SetNavigationMesh" width="24"> Daxs SetNavigationMesh
 Set a Navigation Mesh for the Walk Mode.
 _**CAUTION**_ Pick a mesh with a low vertice count - A Rule of thumb is less then 10.000 vertices. Once picked, a reference guid is saved inside the Rhino file.
