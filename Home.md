@@ -41,24 +41,17 @@ You can turn this off inside the Daxs Settings -> Settings -> General -> [ ] Aut
 Comming soon...
 
 ---
-### <img src="https://raw.githubusercontent.com/leobroom/Daxs/main/Resources/fly.png" alt="Daxs Fly Mode" width="24"> Daxs Settings
-Comming soon...
-### <img src="https://raw.githubusercontent.com/leobroom/Daxs/main/Resources/Walk.png" alt="Daxs Walk Mode" width="24"> Daxs Settings
-Comming soon...
-### <img src="https://raw.githubusercontent.com/leobroom/Daxs/main/Resources/SetCollision.png" alt="Daxs SetCollision" width="24"> Daxs Settings
-Comming soon...
-## Modes
-You can switch between different Gamepad Movement Modes in Daxs.
-
-### Fly Mode
+### <img src="https://raw.githubusercontent.com/leobroom/Daxs/main/Resources/fly.png" alt="Daxs Fly Mode" width="24"> Daxs Fly Mode
 <img src="https://raw.githubusercontent.com/leobroom/Daxs/main/Resources/Wiki/Daxs_FlyMode2.gif" alt="Daxs Fly Mode" width="450">
 
 Fly through your model
-
-### Walk Mode
+### <img src="https://raw.githubusercontent.com/leobroom/Daxs/main/Resources/Walk.png" alt="Daxs Walk Mode" width="24"> Daxs Walk Mode
 <img src="https://raw.githubusercontent.com/leobroom/Daxs/main/Resources/Wiki/Daxs_WalkMode2.gif" alt="Daxs Flywalk Mode" width="450">
 
-walk through your model, or a plane - depending if a navigation mesh is selected. (first-person view)
+Walk through your model, or a plane - depending if a navigation mesh is selected. (first-person view)
+### <img src="https://raw.githubusercontent.com/leobroom/Daxs/main/Resources/SetCollision.png" alt="Daxs SetNavigationMesh" width="24"> Daxs SetNavigationMesh
+Set a Navigation Mesh for the Walk Mode.
+_**CAUTION**_ Pick a mesh with a low vertice count - A Rule of thumb is less then 10.000 vertices. Once picked, a reference guid is saved inside the Rhino file.
 
 ## Change Log
 [Go to Change Log](https://github.com/leobroom/Daxs/wiki/Changelog)
