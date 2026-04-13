@@ -29,14 +29,24 @@ After that, it should work normally.
 
 And that is it.
 
-## Toolbar [0.2.4]
+## Toolbar
 <img src="https://raw.githubusercontent.com/leobroom/Daxs/main/Resources/Wiki/Daxs_Toolbar.png" alt="Daxs Toolbar" width="200">
 
- ### <img src="https://raw.githubusercontent.com/leobroom/Daxs/main/Resources/StartStop.png" alt="Daxs Toolbar" width="24"> Start/Stop Daxs Runtime
+### <img src="https://raw.githubusercontent.com/leobroom/Daxs/main/Resources/StartStop.png" alt="Daxs Start/Stop" width="24"> Start/Stop Daxs Runtime
 
 Starts or stops the Daxs Runtime. The default is, that Daxs is running automatically after a Rhino Instance started.<br/>
 You can turn this off inside the Daxs Settings -> Settings -> General -> [ ] Autostart
 
+### <img src="https://raw.githubusercontent.com/leobroom/Daxs/main/Resources/Settings.png" alt="Daxs Settings" width="24"> Daxs Settings
+Comming soon...
+
+---
+### <img src="https://raw.githubusercontent.com/leobroom/Daxs/main/Resources/fly.png" alt="Daxs Fly Mode" width="24"> Daxs Settings
+Comming soon...
+### <img src="https://raw.githubusercontent.com/leobroom/Daxs/main/Resources/Walk.png" alt="Daxs Walk Mode" width="24"> Daxs Settings
+Comming soon...
+### <img src="https://raw.githubusercontent.com/leobroom/Daxs/main/Resources/SetCollision.png" alt="Daxs SetCollision" width="24"> Daxs Settings
+Comming soon...
 ## Modes
 You can switch between different Gamepad Movement Modes in Daxs.
 
