@@ -2,7 +2,16 @@
 All notable changes to this project will be documented in this file.
  
 The format is based on [Keep a Changelog](http://keepachangelog.com/)
+
+## [0.1.X] unreleased
+
+### Added
+   
+### Changed
+- GitHub Readme & Wiki
  
+### Fixed
+
 ## [0.2.4] 12.04.2026
 
 ### Added
