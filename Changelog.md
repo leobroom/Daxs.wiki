@@ -10,6 +10,7 @@ The format is based on [Keep a Changelog](http://keepachangelog.com/)
 
 ### Changed
 - GitHub Readme & Wiki
+- [Flip left and right trigger](https://github.com/leobroom/Daxs/issues/50)
  
 ### Fixed
 
