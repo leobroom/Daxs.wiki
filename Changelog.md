@@ -3,7 +3,7 @@ All notable changes to this project will be documented in this file.
  
 The format is based on [Keep a Changelog](http://keepachangelog.com/)
 
-## [0.1.X] unreleased
+## [0.2.5] (unreleased)
 
 ### Added
 - [Added InverY- Look Axis in Settings](https://github.com/leobroom/Daxs/issues/49)
