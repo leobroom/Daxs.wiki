@@ -6,7 +6,8 @@ The format is based on [Keep a Changelog](http://keepachangelog.com/)
 ## [0.1.X] unreleased
 
 ### Added
-   
+- [Added InverY- Look Axis in Settings](https://github.com/leobroom/Daxs/issues/49)
+
 ### Changed
 - GitHub Readme & Wiki
  
