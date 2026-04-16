@@ -54,11 +54,18 @@ Global Settings for the Daxs Plugin.
 | WalkSpeedFactor |   |
 
 #### Input Layout
-#### Settings
-#### Custom
-#### About
 
-More comming soon...
+comming soon...
+
+### Settings
+#### General
+#### HUD
+#### WalkMode
+#### Lens+-
+### Custom
+comming soon...
+### About
+About the Autor and Licence of the Daxs plugin 
 
 ---
 ### <img src="https://raw.githubusercontent.com/leobroom/Daxs/main/Resources/fly.png" alt="Daxs Fly Mode" width="24"> Daxs Fly Mode
